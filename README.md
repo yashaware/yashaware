@@ -1,11 +1,12 @@
 <div align="center">
 
 # Yash Aware
-### AI / Data | Python | Machine Learning | Analytics
 
-**Building practical data products that turn messy information into useful decisions.**
+### AI / Data · Python · Machine Learning · Analytics
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-CareerPulse-635BFF?style=for-the-badge)](https://yashaware.github.io/yashaware/career-dashboard/)
+**I build practical AI and data products that turn information into decisions.**
+
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-CareerPulse-6D5DFC?style=for-the-badge)](https://yashaware.github.io/yashaware/career-dashboard/)
 [![GitHub](https://img.shields.io/badge/GitHub-yashaware-111827?style=for-the-badge&logo=github)](https://github.com/yashaware)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/yash-aware-a5980330b)
 
@@ -13,60 +14,71 @@
 
 ---
 
-## 🚀 Featured Live Project
+## ✦ Featured — CareerPulse
 
-### CareerPulse — Job Search Analytics Dashboard
+### Job Search Command Center
 
-A production-style career operations dashboard for tracking applications, measuring funnel conversion, and prioritizing follow-ups.
+**CareerPulse** is a polished, local-first career analytics dashboard designed to make a job search measurable.
 
-**Live:** https://yashaware.github.io/yashaware/career-dashboard/
+**[→ Open the live dashboard](https://yashaware.github.io/yashaware/career-dashboard/)**
 
-**Highlights**
-- 📊 Application, response, interview and offer KPIs
-- 🎯 Interview and recruiter follow-up priority queue
-- 🔎 Searchable application pipeline
-- ➕ Add/remove applications with browser persistence
-- 📥 CSV export
-- 📱 Responsive UI
-- ⚙️ Automated GitHub Pages deployment with GitHub Actions
+**What it does**
+- 📊 Tracks applications, response rate, interview rate and offers
+- 🎯 Creates a priority queue for recruiter follow-ups and interviews
+- 🔎 Searches the application pipeline instantly
+- ➕ Adds and removes opportunities with browser persistence
+- 📥 Exports application data to CSV
+- 🌓 Supports light / dark mode
+- 📱 Responsive across desktop, tablet and mobile
+- ⚙️ Deploys automatically with GitHub Actions + GitHub Pages
 
 **Stack:** HTML · CSS · JavaScript · GitHub Actions · GitHub Pages
 
-> This project demonstrates product thinking, frontend engineering, analytics, automation and deployment in one portfolio-ready application.
+> **Product thinking:** CareerPulse is intentionally more than a static portfolio page — it is a usable tool with state, analytics, responsive UX and deployment automation.
 
 ---
 
 ## 🧠 Technical Focus
 
-| Area | Technologies |
+| Domain | Stack |
 |---|---|
-| Programming | Python, Java, C, JavaScript |
-| Data | Pandas, NumPy, SQL, MySQL, MongoDB |
-| ML / AI | Scikit-learn, TensorFlow, Keras |
-| Analytics | Power BI, Tableau, Matplotlib |
-| Backend | FastAPI, SQLAlchemy |
-| Big Data | Hadoop, Spark, Hive |
-| Tools | Git, GitHub, Jupyter, VS Code |
+| Programming | Python · Java · C · JavaScript |
+| Data | Pandas · NumPy · SQL · MySQL · MongoDB |
+| AI / ML | Scikit-learn · TensorFlow · Keras |
+| Analytics | Power BI · Tableau · Matplotlib |
+| Backend | FastAPI · SQLAlchemy |
+| Big Data | Hadoop · Spark · Hive |
+| Engineering | Git · GitHub · Jupyter · VS Code |
 
-## 📌 Selected Projects
+## 🚀 Selected Work
 
-- **TRAVELX** — FastAPI travel platform with SQLAlchemy/PostgreSQL.
-- **Gemini AI Data Analyst** — AI-assisted data analysis workflow.
-- **Online Payment Fraud Detection** — ML-based transaction risk classification.
-- **Credit Card Fraud Detection** — anomaly/fraud detection pipeline.
-- **Student Management Portal** — Streamlit-based management application.
-- **Sentiment Analysis** — NLP classification of customer reviews.
+| Project | Focus |
+|---|---|
+| **TRAVELX** | FastAPI · PostgreSQL · SQLAlchemy · travel platform |
+| **Gemini AI Data Analyst** | AI-assisted data analysis |
+| **Online Payment Fraud Detection** | Classification · risk detection · EDA |
+| **Credit Card Fraud Detection** | Fraud / anomaly detection |
+| **Student Management Portal** | Streamlit · application development |
+| **Sentiment Analysis** | NLP · customer review classification |
 
-## 📈 What I'm Building
+## 📌 Engineering Approach
 
-I focus on projects that combine **data + AI + software engineering** into usable products, with clean documentation, reproducible workflows and automated deployment.
+**Build → validate → document → automate → deploy.**
+
+I care about projects being understandable and usable, not just notebooks that run once. My repositories increasingly include clear READMEs, reproducible dependencies, CI checks and live demos where appropriate.
+
+## 📫 Connect
+
+- **GitHub:** [@yashaware](https://github.com/yashaware)
+- **LinkedIn:** [Yash Aware](https://linkedin.com/in/yash-aware-a5980330b)
+- **Portfolio:** [CareerPulse](https://yashaware.github.io/yashaware/career-dashboard/)
 
 ---
 
 <div align="center">
 
-### Let's build something useful.
+**Open to AI / ML Engineer · Data Analyst · Data Science opportunities**
 
-**Yash Aware** · AI / Data · Hyderabad, India
+*Building useful things with data, AI and software engineering.*
 
 </div>
