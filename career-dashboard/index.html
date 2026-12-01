@@ -1,48 +1,24 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="CareerPulse — a professional job application and career analytics dashboard.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827"><meta name="description" content="CareerPulse — professional job application and career analytics dashboard.">
 <title>CareerPulse | Job Search Analytics</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="app">
-  <aside class="sidebar">
-    <div class="brand"><span class="logo">CP</span><div><strong>CareerPulse</strong><small>Job Search Analytics</small></div></div>
-    <nav><button class="nav active">Overview</button><button class="nav">Applications</button><button class="nav">Analytics</button></nav>
-    <div class="side-card"><span>Career goal</span><strong>AI / Data roles</strong><small>Hyderabad · Full-time</small></div>
-    <a class="github" href="https://github.com/yashaware" target="_blank" rel="noreferrer">GitHub ↗</a>
-  </aside>
-  <main>
-    <header class="topbar"><div><p class="eyebrow">CAREER OPERATING SYSTEM</p><h1>Application command center</h1><p class="muted">Track applications, measure conversion and focus your next move.</p></div><div class="actions"><button id="exportBtn" class="secondary">Export CSV</button><button id="addBtn" class="primary">+ Add application</button></div></header>
-
-    <section class="kpis">
-      <article><span>Total applications</span><strong id="total">0</strong><small>All tracked opportunities</small></article>
-      <article><span>Response rate</span><strong id="response">0%</strong><small>Responses ÷ applications</small></article>
-      <article><span>Interview rate</span><strong id="interview">0%</strong><small>Interviews ÷ applications</small></article>
-      <article><span>Offers</span><strong id="offers">0</strong><small>Active offer pipeline</small></article>
-    </section>
-
-    <section class="grid">
-      <article class="panel chart-panel"><div class="panel-head"><div><h2>Pipeline</h2><p class="muted">Current application funnel</p></div><span class="live">● LIVE DATA</span></div><div class="bars" id="bars"></div></article>
-      <article class="panel"><div class="panel-head"><div><h2>Priority queue</h2><p class="muted">Next actions that matter</p></div></div><div id="priority"></div></article>
-    </section>
-
-    <section class="panel table-panel"><div class="panel-head"><div><h2>Recent applications</h2><p class="muted">Your latest tracked opportunities</p></div><input id="search" placeholder="Search company or role…"></div>
-      <div class="table-wrap"><table><thead><tr><th>Company</th><th>Role</th><th>Location</th><th>Status</th><th>Applied</th><th>Action</th></tr></thead><tbody id="table"></tbody></table></div>
-    </section>
-
-    <footer>CareerPulse · Built as a portfolio project by <a href="https://github.com/yashaware" target="_blank" rel="noreferrer">Yash Aware</a> · Data stays in your browser.</footer>
-  </main>
-</div>
-
-<div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="close">×</button><h2>Add application</h2><p class="muted">Keep your pipeline current in seconds.</p>
-<form id="form"><label>Company<input name="company" required placeholder="e.g. Deloitte"></label><label>Role<input name="role" required placeholder="e.g. Data Analyst"></label><div class="two"><label>Location<input name="location" placeholder="Hyderabad"></label><label>Status<select name="status"><option>Applied</option><option>Screening</option><option>Interview</option><option>Offer</option><option>Rejected</option></select></label></div><label>Applied date<input name="date" type="date" required></label><button class="primary full">Save application</button></form></div></div>
-<script src="app.js"></script>
-</body>
-</html>
+<div class="app"><aside class="sidebar">
+<div class="brand"><span class="logo">CP</span><div><strong>CareerPulse</strong><small>Job Search Analytics</small></div></div>
+<nav><button class="nav active">Overview</button><button class="nav" onclick="document.querySelector('.table-panel').scrollIntoView({behavior:'smooth'})">Applications</button><button class="nav" onclick="document.querySelector('.chart-panel').scrollIntoView({behavior:'smooth'})">Analytics</button></nav>
+<div class="side-card"><span>Career target</span><strong>AI / Data roles</strong><small>Hyderabad · Full-time</small></div>
+<div class="side-actions"><button id="themeBtn" class="ghost">☾ Dark mode</button><a class="github" href="https://github.com/yashaware" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+</aside>
+<main><header class="topbar"><div><p class="eyebrow">CAREER OPERATING SYSTEM</p><h1>Application command center</h1><p class="muted">Track applications, measure conversion and focus your next move.</p></div><div class="actions"><button id="exportBtn" class="secondary">Export CSV</button><button id="addBtn" class="primary">+ Add application</button></div></header>
+<section class="kpis"><article><span>Total applications</span><strong id="total">0</strong><small>All tracked opportunities</small></article><article><span>Response rate</span><strong id="response">0%</strong><small>Screening + interview + offer</small></article><article><span>Interview rate</span><strong id="interview">0%</strong><small>Interview + offer conversion</small></article><article><span>Offers</span><strong id="offers">0</strong><small>Active offer pipeline</small></article></section>
+<section class="grid"><article class="panel chart-panel"><div class="panel-head"><div><h2>Pipeline</h2><p class="muted">Current application funnel</p></div><span class="live">● LIVE DATA</span></div><div class="bars" id="bars"></div></article>
+<article class="panel"><div class="panel-head"><div><h2>Priority queue</h2><p class="muted">Next actions that matter</p></div></div><div id="priority"></div></article></section>
+<section class="panel table-panel"><div class="panel-head"><div><h2>Recent applications</h2><p class="muted">Your latest tracked opportunities</p></div><input id="search" placeholder="Search company or role…" aria-label="Search applications"></div><div class="table-wrap"><table><thead><tr><th>Company</th><th>Role</th><th>Location</th><th>Status</th><th>Applied</th><th>Action</th></tr></thead><tbody id="table"></tbody></table></div></section>
+<footer>CareerPulse · Built by <a href="https://github.com/yashaware" target="_blank" rel="noreferrer">Yash Aware</a> · Data stays in your browser.</footer></main></div>
+<div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="close" aria-label="Close">×</button><h2>Add application</h2><p class="muted">Keep your pipeline current in seconds.</p><form id="form"><label>Company<input name="company" required placeholder="e.g. Deloitte"></label><label>Role<input name="role" required placeholder="e.g. Data Analyst"></label><div class="two"><label>Location<input name="location" placeholder="Hyderabad"></label><label>Status<select name="status"><option>Applied</option><option>Screening</option><option>Interview</option><option>Offer</option><option>Rejected</option></select></label></div><label>Applied date<input name="date" type="date" required></label><button class="primary full">Save application</button></form></div></div>
+<script src="app.js"></script></body></html>
